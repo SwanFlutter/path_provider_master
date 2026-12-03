@@ -19,8 +19,7 @@ import 'package:pigeon/pigeon.dart';
     cppOptions: CppOptions(namespace: 'path_provider_master'),
     gobjectHeaderOut: 'linux/messages.g.h',
     gobjectSourceOut: 'linux/messages.g.cc',
-    kotlinOut:
-        'android/src/main/kotlin/com/example/path_provider_master/Messages.g.kt',
+    kotlinOut: 'android/src/main/kotlin/com/example/path_provider_master/Messages.g.kt',
     kotlinOptions: KotlinOptions(package: 'com.example.path_provider_master'),
     swiftOut: [
       'ios/path_provider_master/Sources/path_provider_master/Messages.g.swift',

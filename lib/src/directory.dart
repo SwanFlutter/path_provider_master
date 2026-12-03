@@ -13,5 +13,4 @@
 // compile time for native targets, which previously made the stub win on
 // every platform.
 
-export 'directory_io.dart'
-    if (dart.library.js_interop) 'directory_stub.dart';
+export 'directory_io.dart' if (dart.library.js_interop) 'directory_stub.dart';

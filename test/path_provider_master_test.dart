@@ -12,91 +12,76 @@ class MockPathProviderMasterPlatform
 
   @override
   Future<String?> getApplicationDocumentsDirectory() {
-
     throw UnimplementedError();
   }
 
   @override
   Future<String?> getApplicationSupportDirectory() {
-
     throw UnimplementedError();
   }
 
   @override
   Future<String?> getDownloadsDirectory() {
-
     throw UnimplementedError();
   }
 
   @override
   Future<List<String>?> getExternalCacheDirectories() {
-
     throw UnimplementedError();
   }
 
   @override
   Future<List<String>?> getExternalStorageDirectories() {
-
     throw UnimplementedError();
   }
 
   @override
   Future<String?> getExternalStorageDirectory() {
-
     throw UnimplementedError();
   }
 
   @override
   Future<String?> getLibraryDirectory() {
-
     throw UnimplementedError();
   }
 
   @override
   Future<String?> getPublicDCIMDirectory() {
-
     throw UnimplementedError();
   }
 
   @override
   Future<String?> getPublicDocumentsDirectory() {
-
     throw UnimplementedError();
   }
 
   @override
   Future<String?> getPublicDownloadsDirectory() {
-
     throw UnimplementedError();
   }
 
   @override
   Future<String?> getPublicMusicDirectory() {
-
     throw UnimplementedError();
   }
 
   @override
   Future<String?> getPublicPicturesDirectory() {
-
     throw UnimplementedError();
   }
 
   @override
   Future<String?> getPublicVideosDirectory() {
-
     throw UnimplementedError();
   }
 
   @override
   Future<String?> getStorageRootDirectory() {
-
     throw UnimplementedError();
   }
 
   @override
   Future<String?> getTemporaryDirectory() {
-
     throw UnimplementedError();
   }
 }
@@ -109,7 +94,8 @@ void main() {
   });
 
   test('getPlatformVersion', () async {
-    MockPathProviderMasterPlatform fakePlatform = MockPathProviderMasterPlatform();
+    MockPathProviderMasterPlatform fakePlatform =
+        MockPathProviderMasterPlatform();
     PathProviderMasterPlatform.instance = fakePlatform;
 
     expect(await PathProviderMaster.getPlatformVersion(), '42');

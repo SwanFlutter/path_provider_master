@@ -7,8 +7,9 @@ import 'src/messages.g.dart';
 /// non-web platforms.
 class PigeonPathProviderMaster extends PathProviderMasterPlatform {
   /// Creates a new plugin implementation instance.
-  PigeonPathProviderMaster({@visibleForTesting PathProviderMasterPluginApi? api})
-    : _hostApi = api ?? PathProviderMasterPluginApi();
+  PigeonPathProviderMaster({
+    @visibleForTesting PathProviderMasterPluginApi? api,
+  }) : _hostApi = api ?? PathProviderMasterPluginApi();
 
   final PathProviderMasterPluginApi _hostApi;
 
