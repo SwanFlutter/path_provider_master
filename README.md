@@ -58,8 +58,8 @@ This plugin provides all the capabilities of `path_provider` plus additional pub
 
 ### Requirements
 
-- **Flutter**: >= 3.3.0
-- **Dart**: >= 3.10.8
+- **Flutter**: >= 3.50.1
+- **Dart**: >= 3.14.0
 - **Android**: API 21+
 - **iOS**: iOS 12+
 - **Windows**: Windows 10+
